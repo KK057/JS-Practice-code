@@ -1,0 +1,9 @@
+body{
+    text-align: center;
+}
+div{
+    height: 400px;
+    width:300px;
+    margin: auto;
+    border: 3px solid black;
+}

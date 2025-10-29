@@ -1,0 +1,11 @@
+#first{
+    background-color: aqua;
+    width: 400px;
+    height: 300px;
+}
+#second{
+    background-color: blueviolet;
+    height:100px;
+    width: 100px;
+    margin-left: 50px;
+}
